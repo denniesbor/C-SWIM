@@ -18,9 +18,10 @@ This repository provides a reproducible end-to-end pipeline that:
 
 This work builds upon the geoelectric hazard analysis framework developed by Lucas et al. (2020) for 100-year return period assessments, and extends this approach to the substation-level for the U.S. high-voltage power grid. C-SWIM then uses vulnerable substation information to undertake a comprehensive socio-economic impact analysis.
 
-## Paper citation
+## Publications
 
-- Oughton, E.J., Bor, D.K., Weigel, R., Gaunt, C.T., Dogan, R., Huang, L., Love, J.J., & Wiltberger, M. (2024). Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling. *arXiv preprint* [doi.org](https://arxiv.org/abs/2412.18032)
+- Oughton, Bor, et al. (2026). [Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling](https://doi.org/10.1029/2026AV002367). *AGU Advances*, 7, e2026AV002367.
+- Bor, Oughton, Peters, et al. (2026). [Systematic Component-Level Characterization of Electricity Transmission Infrastructure for Space Weather Risk Assessment](https://doi.org/10.1029/2026SW005166). *Space Weather*, 24, e2026SW005166. [Mapping software (C-MAP)](https://github.com/denniesbor/c-map).
 
 ---
 
@@ -28,8 +29,8 @@ This work builds upon the geoelectric hazard analysis framework developed by Luc
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/denniesbor/C-SWIMs.git
-cd c-swim
+git clone https://github.com/denniesbor/C-SWIM.git
+cd C-SWIM
 
 # 2. Create and activate the conda environment
 conda env create -f environment.yml
@@ -184,7 +185,7 @@ python run_val.py --steps 01 02    # TVA GIC comparison only
 
 ## Reproducible Mapping - GIC Network Construction and Validation
 
-The `rep_mapping/` module demonstrates the direct application of the annotation dataset described in Oughton et al. (2024) to construct and validate a physics-based GIC network for the Tennessee Valley Authority (TVA) region using entirely open-source data.
+The `rep_mapping/` module demonstrates the direct application of the annotation dataset described in Bor et al. (2026) to construct and validate a physics-based GIC network for the Tennessee Valley Authority (TVA) region using entirely open-source data.
 
 ### What it does
 
@@ -258,13 +259,14 @@ All settings are in `configs/settings.py`:
 If you use this pipeline in your research, please cite:
 
 ```bibtex
-@misc{oughton2024physics,
-  title={Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling},
-  author={Oughton, Edward J. and Bor, Dennies K. and Weigel, Robert and Gaunt, C. Trevor and Dogan, Ramiz and Huang, Lucy and Love, Jeffrey J. and Wiltberger, Michael},
-  year={2024},
-  eprint={2412.18032},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2412.18032}
+@article{oughton2026risks,
+  author = {Oughton, E. J. and Bor, D. K. and Weigel, R. S. and Gaunt, C. T. and Dogan, R. and Huang, L. and Love, J. J. and Wiltberger, M.},
+  title = {Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling},
+  journal = {AGU Advances},
+  year = {2026},
+  volume = {7},
+  pages = {e2026AV002367},
+  doi = {10.1029/2026AV002367}
 }
 
 @dataset{bor2025geomag,
@@ -276,12 +278,14 @@ If you use this pipeline in your research, please cite:
   url = {https://doi.org/10.5281/zenodo.16994602}
 }
 
-@article{oughton_reproducible_2024,
-  title = {A {Reproducible} {Method} for {Mapping} {Electricity} {Transmission} {Infrastructure} for {Space} {Weather} {Risk} {Assessment}},
-  year = {2024},
-  doi = {10.48550/arXiv.2412.17685},
-  journal = {arXiv.org},
-  author = {Oughton, E. and Peters, Evan Alexander and Bor, Dennies and Rivera, Noah and Gaunt, C. T. and Weigel, Robert}
+@article{bor2026components,
+  author = {Bor, D. K. and Oughton, E. J. and Peters, E. A. and Rivera, N. and Gaunt, C. T. and Weigel, R. S. and Wiltberger, M.},
+  title = {Systematic Component-Level Characterization of Electricity Transmission Infrastructure for Space Weather Risk Assessment},
+  journal = {Space Weather},
+  year = {2026},
+  volume = {24},
+  pages = {e2026SW005166},
+  doi = {10.1029/2026SW005166}
 }
 
 @misc{wilkerson_gic--related_2025,
