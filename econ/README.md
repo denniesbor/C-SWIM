@@ -113,7 +113,7 @@ Settings in [`../configs/settings.py`](../configs/settings.py):
 
 ## Related Publication
 
-Oughton, E. J., Bor, D. K., Weigel, R., Gaunt, C. T., Dogan, R., Huang, L., Love, J. J., & Wiltberger, M. (2024). Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling. [*arXiv:2412.18032*](https://arxiv.org/abs/2412.18032)
+Oughton, E. J., Bor, D. K., Weigel, R. S., Gaunt, C. T., Dogan, R., Huang, L., Love, J. J., & Wiltberger, M. (2026). Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling. *AGU Advances*, 7(6), e2026AV002367. [https://doi.org/10.1029/2026AV002367](https://doi.org/10.1029/2026AV002367)
 
 ## Contact
 

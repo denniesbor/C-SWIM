@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+type: software
+title: "C-SWIM: Coupled Space Weather Impact Model"
+message: "Please cite Oughton et al. (2026) for the national grid and economic analysis. For the mapping method, cite Bor et al. (2026)."
+repository-code: "https://github.com/denniesbor/C-SWIM"
+authors:
+  - family-names: Bor
+    given-names: Dennies K.
+  - family-names: Oughton
+    given-names: Edward J.
+preferred-citation:
+  type: article
+  title: Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling
+  authors:
+    - family-names: Oughton
+      given-names: Edward J.
+    - family-names: Bor
+      given-names: Dennies K.
+    - family-names: Weigel
+      given-names: Robert S.
+    - family-names: Gaunt
+      given-names: C. Trevor
+    - family-names: Dogan
+      given-names: Ridvan
+    - family-names: Huang
+      given-names: Liling
+    - family-names: Love
+      given-names: Jeffrey J.
+    - family-names: Wiltberger
+      given-names: Michael
+  journal: AGU Advances
+  year: 2026
+  volume: 7
+  issue: 6
+  start: e2026AV002367
+  doi: "10.1029/2026AV002367"
+  url: "https://doi.org/10.1029/2026AV002367"
+references:
+  - type: article
+    title: Systematic Component-Level Characterization of Electricity Transmission Infrastructure for Space Weather Risk Assessment
+    authors:
+      - family-names: Bor
+        given-names: Dennies K.
+      - family-names: Oughton
+        given-names: Edward J.
+      - family-names: Peters
+        given-names: Evan A.
+      - family-names: Rivera
+        given-names: Noah
+      - family-names: Gaunt
+        given-names: C. Trevor
+      - family-names: Weigel
+        given-names: Robert S.
+      - family-names: Wiltberger
+        given-names: Michael
+    journal: Space Weather
+    year: 2026
+    volume: 24
+    issue: 9
+    start: e2026SW005166
+    doi: "10.1029/2026SW005166"
+    url: "https://doi.org/10.1029/2026SW005166"

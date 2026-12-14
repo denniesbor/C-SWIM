@@ -20,8 +20,10 @@ This work builds upon the geoelectric hazard analysis framework developed by Luc
 
 ## Publications
 
-- Oughton, Bor, et al. (2026). [Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling](https://doi.org/10.1029/2026AV002367). *AGU Advances*, 7, e2026AV002367.
-- Bor, Oughton, Peters, et al. (2026). [Systematic Component-Level Characterization of Electricity Transmission Infrastructure for Space Weather Risk Assessment](https://doi.org/10.1029/2026SW005166). *Space Weather*, 24, e2026SW005166. [Mapping software (C-MAP)](https://github.com/denniesbor/c-map).
+- **Grid and economic analysis.** Oughton, Bor, et al. (2026). [Major Space Weather Risks Identified via Coupled Physics-Engineering-Economic Modeling](https://doi.org/10.1029/2026AV002367). *AGU Advances*, 7(6), e2026AV002367.
+- **Component mapping.** Bor, Oughton, Peters, et al. (2026). [Systematic Component-Level Characterization of Electricity Transmission Infrastructure for Space Weather Risk Assessment](https://doi.org/10.1029/2026SW005166). *Space Weather*, 24(9), e2026SW005166. [Mapping software (C-MAP)](https://github.com/denniesbor/c-map).
+
+[BibTeX entries](#citation)
 
 ---
 
@@ -185,7 +187,7 @@ python run_val.py --steps 01 02    # TVA GIC comparison only
 
 ## Reproducible Mapping - GIC Network Construction and Validation
 
-The `rep_mapping/` module demonstrates the direct application of the annotation dataset described in Bor et al. (2026) to construct and validate a physics-based GIC network for the Tennessee Valley Authority (TVA) region using entirely open-source data.
+The `rep_mapping/` module demonstrates the direct application of the annotation dataset described in [Bor et al. (2026)](https://doi.org/10.1029/2026SW005166) to construct and validate a physics-based GIC network for the Tennessee Valley Authority (TVA) region using entirely open-source data.
 
 ### What it does
 
@@ -196,7 +198,7 @@ The `rep_mapping/` module demonstrates the direct application of the annotation 
 
 ### Data availability
 
-Derived outputs are provided in `data/rep_data/` and do not require access to the raw storm or measurement data. Raw TVA GIC measurements are not included — see Wilkerson et al. (2025) for observational data access.
+Derived outputs are provided in `data/rep_data/` and do not require access to the raw storm or measurement data. For access to the original TVA measurements, see [Wilkerson et al. (2026)](https://doi.org/10.1029/2025SW004758).
 
 ### Running the pipeline
 
@@ -256,7 +258,7 @@ All settings are in `configs/settings.py`:
 
 ## Citation
 
-If you use this pipeline in your research, please cite:
+Please cite [Oughton et al. (2026)](https://doi.org/10.1029/2026AV002367) for the national grid and economic analysis. For the mapping method, cite [Bor et al. (2026)](https://doi.org/10.1029/2026SW005166).
 
 ```bibtex
 @article{oughton2026risks,
@@ -265,8 +267,10 @@ If you use this pipeline in your research, please cite:
   journal = {AGU Advances},
   year = {2026},
   volume = {7},
+  number = {6},
   pages = {e2026AV002367},
-  doi = {10.1029/2026AV002367}
+  doi = {10.1029/2026AV002367},
+  url = {https://doi.org/10.1029/2026AV002367}
 }
 
 @dataset{bor2025geomag,
@@ -284,15 +288,21 @@ If you use this pipeline in your research, please cite:
   journal = {Space Weather},
   year = {2026},
   volume = {24},
+  number = {9},
   pages = {e2026SW005166},
-  doi = {10.1029/2026SW005166}
+  doi = {10.1029/2026SW005166},
+  url = {https://doi.org/10.1029/2026SW005166}
 }
 
-@misc{wilkerson_gic--related_2025,
-  title = {{GIC}--{Related} {Observations} {During} the {May} 2024 {Geomagnetic} {Storm} in the {United} {States}},
-  year = {2025},
-  doi = {10.48550/arXiv.2507.07009},
-  publisher = {arXiv},
+@article{wilkerson_gic_related_2026,
+  title = {{GIC}-{Related} {Observations} {During} the {May} 2024 {Geomagnetic} {Storm} in the {United} {States}},
+  volume = {24},
+  number = {5},
+  pages = {e2025SW004758},
+  year = {2026},
+  doi = {10.1029/2025SW004758},
+  url = {https://doi.org/10.1029/2025SW004758},
+  journal = {Space Weather},
   author = {Wilkerson, L. A. and Weigel, R. S. and Thomas, D. and Bor, D. and Oughton, E. J. and Gaunt, C. T. and Balch, C. C. and Wiltberger, M. J. and Pulkkinen, A.}
 }
 

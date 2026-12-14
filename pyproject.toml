@@ -9,6 +9,11 @@ description = "C-SWIM: Power grid GIC impact assessment pipeline"
 authors = [{name = "Dennies Bor"}, {name = "Ed Oughton"}]
 requires-python = ">=3.10"
 
+[project.urls]
+Repository = "https://github.com/denniesbor/C-SWIM"
+"Grid and economic analysis" = "https://doi.org/10.1029/2026AV002367"
+"Mapping method" = "https://doi.org/10.1029/2026SW005166"
+
 [project.scripts]
 run-val         = "run_val:main"
 run-econ        = "run_econ:main"
